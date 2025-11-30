@@ -1,0 +1,10 @@
+kunsang_portfolio/
+│ index.html
+│
+└── assets/
+     ├── style.css
+     ├── script.js
+     ├── portrait.svg
+     ├── hero-bg.svg
+     ├── placeholder-1.svg
+     └── ...
